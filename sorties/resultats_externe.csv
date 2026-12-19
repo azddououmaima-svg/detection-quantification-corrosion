@@ -1,0 +1,13 @@
+image,type,% sans filtre,% avec filtre,zones sans filtre,zones avec filtre
+Imag203.tif,rouille,90.6,0.1,1,0
+Imag205.tif,rouille,6.5,0.2,2,0
+Imag225.tif,rouille,18.5,1.5,4,0
+Imag233.tif,rouille,0.4,0.3,1,0
+Imag241.tif,rouille,89.5,0.0,1,0
+Imag26.tif,rouille,10.7,10.6,17,16
+Imag53.tif,rouille,0.4,0.4,0,0
+Imag65.tif,rouille,2.4,2.4,1,1
+faux01.jpg,faux ami,100.0,0.0,1,0
+faux02.jpg,faux ami,100.0,0.0,1,0
+faux03.jpg,faux ami,86.3,0.3,1,0
+faux04.jpg,faux ami,100.0,100.0,1,1

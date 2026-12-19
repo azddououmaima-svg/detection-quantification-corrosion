@@ -1,0 +1,27 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Fichiers système macOS
+.DS_Store
+
+# Configuration Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires
+*.log
+
+# Données : non versionnées (volume, photos personnelles, licences des images externes)
+dataset/
+
+# Modèles entraînés (régénérés par le notebook 08)
+*.joblib
+
+# Figures contenant des images externes ou du jeu de données public
+sorties/planche_externe.png
+sorties/planche_eval_neuve.png
+sorties/361_resultat.png

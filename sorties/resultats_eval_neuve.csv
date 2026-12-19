@@ -1,0 +1,6 @@
+image,attendu,% sans filtre,verdict sans filtre,% ancien filtre,verdict ancien filtre,% nouveau filtre,verdict nouveau filtre
+neuf01,faux ami,67.7,mal,2.4,bien,1.8,bien
+neuf02,faux ami,81.9,mal,0.5,bien,0.2,bien
+neuf03,faux ami,41.9,mal,38.9,mal,38.7,mal
+neuf04,rouille,34.7,bien,30.2,bien,1.7,mal
+neuf05,rouille,100.0,bien,100.0,bien,0.0,mal

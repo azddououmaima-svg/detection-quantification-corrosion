@@ -1,0 +1,29 @@
+Source : Rios M., Netto P. I., Roehl D. (2023), "Images and pixel annotations for corrosion segmentation", Mendeley Data, V1, doi:10.17632/kcyn4nhv2c.1
+Lien : https://data.mendeley.com/datasets/kcyn4nhv2c
+Licence : CC BY 4.0
+Fichiers utilisés : Imag26, Imag53, Imag65, Imag203, Imag205, Imag225, Imag233, Imag241
+Usage : évaluation de l'extension rouille / peinture uniquement, aucun réglage de seuil.
+faux01.jpg : <a href="https://commons.wikimedia.org/wiki/File:Surfaces_exterior_wall_of_a_restaurant_painted_orange_closeup_view.JPG">Tomwsulcer</a>, CC0, via Wikimedia Commons
+faux02.jpg : <a href="https://commons.wikimedia.org/wiki/File:Surface_wall_paint_yellow.jpg">Titus Tscharntke</a>, Public domain, via Wikimedia Commons
+faux03.jpg : <a href="https://commons.wikimedia.org/wiki/File:Flemish_bond_weathered_brick_wall_Harlow_Museum_%26_Walled_Gardens,_Essex_01.jpg">Acabashi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+faux04.jpg : <a href="https://commons.wikimedia.org/wiki/File:Red-brick-wall-texture-3.jpg">MartinThoma</a>, CC0, via Wikimedia Commons 
+neg01.jpg : <a href="https://commons.wikimedia.org/wiki/File:Yellow_(13884741840).jpg">XoMEoX</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+neg02.jpg : <a href="https://commons.wikimedia.org/wiki/File:Orange_peeling_paint_-a.jpg">Tudor</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+neg03.jpg : <a href="https://commons.wikimedia.org/wiki/File:Peeling_Paint.jpg">Si Griffiths</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+neg04.jpg : <a href="https://commons.wikimedia.org/wiki/File:Shed,_outside_storage,_old_wooden_door,_hasp,_hook,_code_padlock,_red_paint,_(utebod,_skjul,_uthus,_d%C3%B8r,_r%C3%B8d_vegg,_hengel%C3%A5s,_haspe,_d%C3%B8rkrok)_T%C3%B8nsberg,_Norway_2019-08-28_DSC05588.jpg">Wolfmann</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+neg05.jpg : <a href="https://commons.wikimedia.org/wiki/File:Dark_red_garnet_painted_speckled_concrete_seamless_building_wall_texture.jpg">Sisters.seamless</a>, CC0, via Wikimedia Commons
+neg06.jpg : <a href="https://commons.wikimedia.org/wiki/File:Close_up_of_Red_Brick_Wall_in_Toronto,_Canada.jpg">Silver Dovelet</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+neg07.jpg : <a href="https://commons.wikimedia.org/wiki/File:Close_up_wall_texture.jpg">Titus Tscharntke</a>, Public domain, via Wikimedia Commons
+neg08.jpg : <a href="https://commons.wikimedia.org/wiki/File:Surfaces_vertical_brick_wall_closeup_view.JPG">Tomwsulcer</a>, CC0, via Wikimedia Commons
+neg09.jpg : <a href="https://commons.wikimedia.org/wiki/File:Surfaces_brick_wall_with_mortar_closeup_view.JPG">Tomwsulcer</a>, CC0, via Wikimedia Commons
+neg10.jpg : <a href="https://commons.wikimedia.org/wiki/File:Smooth_orange_Arabian_desert_sand_seamless_ground_texture.jpg">Sisters.seamless</a>, CC0, via Wikimedia Commons
+neg11.jpg : <a href="https://commons.wikimedia.org/wiki/File:Coral_Pink_Sand_Dunes_1989_15.jpg">LBM1948</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+neg12.jpg : <a href="https://commons.wikimedia.org/wiki/File:Dry_ground_of_the_Negev_desert,_Israel.jpg">מינוזיג - MinoZig</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+neg13.jpg : <a href="https://commons.wikimedia.org/wiki/File:Kirschholzbrett_--_2021_--_7656.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+neg14.jpg : <a href="https://commons.wikimedia.org/wiki/File:Texture_2030_08.jpg">Laurent.Jamaire</a>, CC0, via Wikimedia Commons
+neg15.jpg : <a href="https://commons.wikimedia.org/wiki/File:LeatherTexture.jpg">Gaz Davidson (user:bitplane)</a>, Public domain, via Wikimedia Commons
+neuf01.jpg : <a href="https://commons.wikimedia.org/wiki/File:SAA_Gemeinde_Dossenheim_Januar_2012.JPG">4028mdk09</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+neuf02.jpg : <a href="https://commons.wikimedia.org/wiki/File:Terraccotta_Flower_Pot.jpg">Si Griffiths</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+neuf03.jpg : <a href="https://commons.wikimedia.org/wiki/File:Shipping_containers21.jpg">Dan5990</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+neuf04.jpg : <a href="https://commons.wikimedia.org/wiki/File:Rusty_steel_plate.jpg">Fumikas Sagisavas</a>, CC0, via Wikimedia Commons
+neuf05.jpg : <a href="https://commons.wikimedia.org/wiki/File:Rusty_metal_03_diff_16k_(Amal_Kumar_via_Poly_Haven).png">Amal Kumar (https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar) via Poly Haven</a>, CC0, via Wikimedia Commons
