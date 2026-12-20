@@ -11,7 +11,7 @@ corrosion en trois classes : faible, modérée, sévère.
 
 1. **Prétraitement** (`scripts/pretraitement.py`) : CLAHE sur le canal L (correction d'éclairage),
    filtre bilatéral (filtrage). Une normalisation de couleur (Shades of Gray) est implémentée mais
-   désactivée (`segmentation.NORMALISER = False`) : elle dégradait l'IoU sur la validation.
+   désactivée (`segmentation.NORMALISER = False`) : elle n'améliore pas l'IoU (0,381 avec, 0,394 sans, sur 60 images de validation) mais réduit un peu l'erreur sur le pourcentage (11,3 contre 13,3 points).
 2. **Segmentation** (`scripts/segmentation.py`) : masque couleur HSV ou Lab, intersecté avec un
    critère de texture (rugosité LBP), puis ouverture et fermeture morphologiques.
 3. **Quantification** (`scripts/quantification.py`) : pourcentage de surface corrodée (sur
