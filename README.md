@@ -125,5 +125,5 @@ utile ; l'apport de la texture et du prétraitement n'est pas mesurable (`sortie
 
 ## Livrables
 
-- Rapport : fourni séparément (formulaire de soumission).
-- Vidéo de démonstration : LIEN À AJOUTER
+- Rapport : fichier PDF à la racine du dépôt.
+- Vidéo de démonstration : https://drive.google.com/file/d/1F359Lf9M6O9wA-Hcin5WqxzD513CJDxp/view?usp=sharing
