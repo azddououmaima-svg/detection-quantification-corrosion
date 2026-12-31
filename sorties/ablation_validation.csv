@@ -1,0 +1,9 @@
+variante,IoU,F1,erreur %
+1. HSV seul,0.362,0.495,13.0
+2. Lab seul,0.35,0.488,12.3
+3. HSV OU Lab,0.388,0.524,13.8
+4. HSV OU Lab + texture (LBP),0.388,0.525,13.8
+5. (4) + nettoyage morphologique,0.397,0.531,13.7
+6. (5) + prétraitement = méthode complète,0.394,0.532,13.3
+7. Méthode complète sans texture,0.394,0.531,13.4
+8. Méthode complète sans nettoyage,0.388,0.527,13.3

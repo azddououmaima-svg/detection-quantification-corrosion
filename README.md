@@ -12,8 +12,8 @@ corrosion en trois classes : faible, modérée, sévère.
 1. **Prétraitement** (`scripts/pretraitement.py`) : CLAHE sur le canal L (correction d'éclairage),
    filtre bilatéral (filtrage). Une normalisation de couleur (Shades of Gray) est implémentée mais
    désactivée (`segmentation.NORMALISER = False`) : elle n'améliore pas l'IoU (0,381 avec, 0,394 sans, sur 60 images de validation) mais réduit un peu l'erreur sur le pourcentage (11,3 contre 13,3 points).
-2. **Segmentation** (`scripts/segmentation.py`) : masque couleur HSV ou Lab, intersecté avec un
-   critère de texture (rugosité LBP), puis ouverture et fermeture morphologiques.
+2. **Segmentation** (`scripts/segmentation.py`) : union des masques de couleur HSV et Lab, combinée
+   (ET logique) à un critère de texture (rugosité LBP), puis ouverture et fermeture morphologiques.
 3. **Quantification** (`scripts/quantification.py`) : pourcentage de surface corrodée (sur
    l'image entière) et nombre de zones connexes (surface minimale : 0,1 % de l'image).
 4. **Classement** (`scripts/classification.py`) : faible (≤ 10 %), modérée (≤ 33 %), sévère (> 33 %).
@@ -25,6 +25,7 @@ corrosion en trois classes : faible, modérée, sévère.
 scripts/      code de l'application (main.py) et des modules
 notebooks/    exploration, validation et évaluations (01 à 09)
 sorties/      résultats chiffrés (CSV) et figures
+exemples/     deux photographies pour tester le programme (obj34 : cas réussi, obj16 : échec)
 requirements.txt
 SOURCES_EXTERNES.txt   auteurs, liens et licences des images externes
 ```
@@ -48,12 +49,24 @@ pip install -r requirements.txt
 Depuis la racine du dépôt :
 
 ```
-python scripts/main.py chemin/vers/image.jpg
+python scripts/main.py exemples/obj34.jpeg
 python scripts/main.py chemin/vers/image.jpg --sortie sorties
 ```
 
 Le programme affiche le pourcentage de surface corrodée, le nombre de zones et le niveau,
 et enregistre une figure `<nom>_resultat.png` (image, masque, contours) dans le dossier de sortie.
+
+Démonstration pas à pas (une fenêtre par étape ; Entrée dans le terminal pour passer à la suivante) :
+
+```
+python scripts/demo_pas_a_pas.py exemples/obj34.jpeg
+```
+
+Étude d'ablation sur les 60 images de validation Virginia Tech (nécessite `dataset/`) :
+
+```
+python scripts/ablation_validation.py
+```
 
 ## Reproduire les évaluations
 
@@ -74,7 +87,8 @@ Le dossier `dataset/` n'est pas versionné.
   in Civil Engineering*, 36(6), DOI 10.1061/(ASCE)CP.1943-5487.0001045.
   Licence : voir la page du jeu de données. L'arborescence attendue est vérifiée dans le notebook 01.
 - **Photos personnelles** : 40 photos de surfaces métalliques prises par l'auteure, annotées
-  avec Labelme (étiquette « rouille » ; fichier JSON vide pour une surface saine). Non diffusées.
+  avec Labelme (étiquette « rouille » ; annotation vide lorsqu'aucune rouille n'est annotée).
+  Seules deux photos (obj34 et obj16) sont fournies dans `exemples/` ; les autres ne sont pas diffusées.
 - **Images externes** (extension uniquement, jamais utilisées pour régler des seuils) :
   voir `SOURCES_EXTERNES.txt`.
 
@@ -96,13 +110,20 @@ Le dossier `dataset/` n'est pas versionné.
 | Photos personnelles, TEST | 25 | 0,381 | 0,510 | 15,9 | 76 % |
 
 L'IoU et le F1 des photos personnelles ne portent que sur les images contenant de la rouille
-annotée : les 8 photos saines (masque vide) en sont exclues (IoU non défini).
+annotée : les 8 photos à annotation vide en sont exclues (IoU non défini).
+
+Étude d'ablation (Virginia Tech, validation) : l'union HSV et Lab est la composante la plus
+utile ; l'apport de la texture et du prétraitement n'est pas mesurable (`sorties/ablation_validation.csv`).
 
 ## Limites principales
 
 - Les surfaces chaudes uniformes non métalliques (sable, bois, brique, peinture orange) sont
   parfois détectées comme de la rouille.
-- Les zones de rouille sombres sont sous-détectées ; les niveaux sévères sont sous-estimés
-  et les niveaux faibles sur-estimés.
+- Les niveaux sévères sont sous-estimés et les niveaux faibles sur-estimés sur Virginia Tech.
 - Le pourcentage est calculé sur l'image entière, pas sur la seule surface métallique.
-- L'extension (filtre par zones) donne un résultat partiel, analysé dans le rapport.
+- L'extension (filtre par zones) n'a pas amélioré les résultats : voir le rapport.
+
+## Livrables
+
+- Rapport : fourni séparément (formulaire de soumission).
+- Vidéo de démonstration : LIEN À AJOUTER
